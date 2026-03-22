@@ -1,0 +1,46 @@
+[
+  {
+    "serialNumber": "SN-597017",
+    "deviceId": "3c32138c-dc4d-4c38-8e70-e50698090628",
+    "macAddress": "02:43:5d:3b:65:dd",
+    "deviceSecret": "f1654ddc-854e-4553-a5a7-1fa6dfe1d74b",
+    "provisioned": true,
+    "createdAt": "2026-03-04T21:17:30.110209+00:00",
+    "cloudId": "CLOUD-f122b15c-c6fa-43ce-a8be-e32e767fb30d",
+    "provisionedAt": "2026-03-04T22:23:40.170485+00:00"
+  },
+  {
+    "serialNumber": "SN-233804",
+    "deviceId": "92cedac3-fafa-4790-b095-6d86f2d21f4f",
+    "macAddress": "02:59:a1:9f:a5:7a",
+    "deviceSecret": "2e77a38f-2e1b-4a96-9c02-5467760b9b2d",
+    "provisioned": true,
+    "createdAt": "2026-03-04T22:02:15.709886+00:00",
+    "cloudId": "CLOUD-f346cd2b-b3ea-4090-99a0-1c88f86afd5e",
+    "provisionedAt": "2026-03-05T21:40:54.401908+00:00"
+  },
+  {
+    "serialNumber": "SN-692447",
+    "deviceId": "3df3f017-26f1-4031-a86e-9da9af439660",
+    "macAddress": "02:50:09:73:39:0d",
+    "deviceSecret": "6a956731-3270-4a5d-81b7-55a4b1e424c9",
+    "provisioned": false,
+    "createdAt": "2026-03-05T21:41:06.870165+00:00"
+  },
+  {
+    "serialNumber": "SN-578280",
+    "deviceId": "a87c390f-699d-4c92-9503-ad333ca80062",
+    "macAddress": "02:e1:70:3f:c5:66",
+    "deviceSecret": "5ffb3b64-ff2f-45f4-af85-bc9178f90575",
+    "provisioned": false,
+    "createdAt": "2026-03-05T21:41:14.580718+00:00"
+  },
+  {
+    "serialNumber": "SN-418488",
+    "deviceId": "d362a7f4-27bd-4016-bede-b570a2064864",
+    "macAddress": "02:10:22:e5:bb:09",
+    "deviceSecret": "7219a16a-548f-43e7-a48b-29759b2132b7",
+    "provisioned": false,
+    "createdAt": "2026-03-17T22:00:26.973738+00:00"
+  }
+]
